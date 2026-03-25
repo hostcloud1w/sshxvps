@@ -2,10 +2,10 @@
 
 echo "Starting SSHX VPS..."
 
-# Start SSHX session
-sshx
+sshx &
 
-# Keep container alive
+# Keep activity running
 while true; do
+    echo "alive $(date)"
     sleep 60
 done
